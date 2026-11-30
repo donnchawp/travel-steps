@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1544" height="500" viewBox="0 0 1544 500">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f7f5f0" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#f7f5f0" stop-opacity="1"/>
+      <stop offset="0.58" stop-color="#f7f5f0" stop-opacity="0"/>
+    </linearGradient>
+    <g id="m">
+      <circle r="26" fill="#fff" stroke="#e8591a" stroke-width="5"/>
+    </g>
+  </defs>
+  <rect width="1544" height="500" fill="#aad3df"/>
+  <!-- land -->
+  <path d="M760 -10 C830 40 800 90 860 120 C910 145 880 200 930 220 C990 245 960 300 1010 330 C1060 360 1020 420 1080 450 C1130 475 1120 510 1120 510 L1560 510 L1560 -10 Z" fill="#f2efe9"/>
+  <path d="M1180 60 C1230 40 1290 70 1280 120 C1270 170 1210 160 1190 130 C1170 100 1150 75 1180 60 Z" fill="#cde8c4"/>
+  <path d="M1330 280 C1390 260 1450 300 1430 350 C1410 390 1350 380 1330 350 C1310 320 1300 295 1330 280 Z" fill="#cde8c4"/>
+  <path d="M760 -10 C830 40 800 90 860 120 C910 145 880 200 930 220 C990 245 960 300 1010 330 C1060 360 1020 420 1080 450 C1130 475 1120 510 1120 510" fill="none" stroke="#b9a7c8" stroke-width="3" stroke-dasharray="10 7"/>
+  <!-- route -->
+  <path d="M1440 110 C1360 120 1260 170 1150 175 C1080 178 1020 200 990 255 C965 300 1040 320 1100 330 C1170 342 1200 400 1290 410"
+        fill="none" stroke="#e8591a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="1544" height="500" fill="url(#fade)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#e8591a" text-anchor="middle">
+    <g transform="translate(1440 110)"><use href="#m"/><text y="8">1a</text></g>
+    <g transform="translate(1150 175)"><use href="#m"/><text y="8">1b</text></g>
+    <g transform="translate(990 255)"><use href="#m"/><text y="8">2a</text></g>
+    <g transform="translate(1100 330)"><use href="#m"/><text y="8">3a</text></g>
+    <g transform="translate(1290 410)"><use href="#m"/><text y="8">4a</text></g>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#1d1d1b">
+    <text x="90" y="225" font-size="72" font-weight="700" letter-spacing="-1">Travel Steps</text>
+    <text x="90" y="305" font-size="72" font-weight="700" letter-spacing="-1">Storyteller</text>
+    <text x="92" y="370" font-size="30" fill="#55524c">Tell a trip's story from its photos</text>
+  </g>
+</svg>

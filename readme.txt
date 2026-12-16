@@ -4,7 +4,7 @@ Tags: travel, journal, map, immich, dawarich
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 0.7.0
+Stable tag: 0.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -114,7 +114,7 @@ Place names come from [GeoNames](https://www.geonames.org), licensed under [CC B
 
 == Changelog ==
 
-= Unreleased =
+= 0.7.1 =
 * WpApp, the framework Travel Steps is built on, is updated from 1.9.2 to 2.6.0. Among other things, Settings › WP Apps now lets an administrator choose to report the installation to the WP Apps catalog. It's off unless turned on. See External services.
 
 = 0.7.0 =

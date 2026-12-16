@@ -83,7 +83,7 @@ Deleting it on the Plugins screen deletes the cached photos and every subscripti
 
 == External services ==
 
-Travel Steps connects to three services, and sends nothing anywhere else. Leaflet, the map library, ships with the plugin.
+Travel Steps connects to three services, and sends nothing anywhere else. Leaflet, the map library, ships with the plugin. WpApp, the framework it's built on, can also send a report to its catalog, but only if an administrator turns that on.
 
 = OpenStreetMap map tiles =
 
@@ -101,11 +101,21 @@ If you set up Dawarich, syncing a trip makes your WordPress server ask your Dawa
 
 Syncing a trip makes your WordPress server ask your Immich server for the photos taken during the trip, or in the album you chose. It sends the trip author's Immich API key and the date range or album id. The trip edit page also lists the author's Immich albums, and only the author sees them. Your WordPress server fetches the photos on trip pages from Immich and serves them from your site, so visitors never contact Immich. After a sync, or a change to which photos a trip shows, your server also fetches every photo visitors can see on the trip in the background, using the trip author's key, and keeps a copy. That way the trip keeps working without Immich, unless an administrator sets cached photos to be deleted after a number of days. A photo deleted that way is fetched from Immich again when someone next views it. Immich is self-hosted software, so its terms and privacy are those of whoever runs that server. See [immich.app](https://immich.app).
 
+= WP Apps catalog (off unless an administrator turns it on) =
+
+WpApp adds a WP Apps page under Settings. If an administrator ticks "Include this installation in community counts" there, your WordPress server sends a report to wpapps.kirk.at, run by WpApp's author, when the setting is saved and then weekly. The report holds a random installation ID and the IDs of WpApp apps on the site that declare one, which Travel Steps doesn't. It doesn't include your site's address or account details. If an administrator also chooses to share a public profile, that adds their display name, avatar and an optional link. wpapps.kirk.at sees your server's IP address. Turning the setting off asks for the report to be deleted. A report expires after 90 days without an update. Nothing is sent while the setting is off.
+
+* [What is sent, and how to turn it off for a whole site](https://github.com/akirk/wp-app/blob/main/docs/reporting.md)
+* [wpapps.kirk.at](https://wpapps.kirk.at/)
+
 == Credits ==
 
 Place names come from [GeoNames](https://www.geonames.org), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The plugin ships towns of 500 people or more, and country names, trimmed to names, countries and positions. Most neighbourhoods and historical places are left out, and Paris's and Marseille's arrondissements are named after their city. Because the names ship with the plugin, naming a place sends nothing anywhere.
 
 == Changelog ==
+
+= Unreleased =
+* WpApp, the framework Travel Steps is built on, is updated from 1.9.2 to 2.6.0. Among other things, Settings › WP Apps now lets an administrator choose to report the installation to the WP Apps catalog. It's off unless turned on. See External services.
 
 = 0.7.0 =
 * A trip can print as a short book of photos you choose. On the trip's page, press Edit photos, then Print on the photos you want, which changes nothing visitors see. The Print button then opens a cover page and, for each place with photos chosen, its text on a page, its lead photo alone, and its other photos two to a page. Five photos a place work best. It's laid out for A4, or A5 to fold into a zine, with steps on the page for printing it as a booklet; on US Letter, print with fit to page. Print it, or save it as a PDF to keep. Printing takes a login.

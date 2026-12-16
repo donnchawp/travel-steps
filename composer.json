@@ -5,7 +5,7 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=8.0",
-		"akirk/wp-app": "^1.9"
+		"akirk/wp-app": "^2.6"
 	},
 	"autoload": {
 		"psr-4": {
